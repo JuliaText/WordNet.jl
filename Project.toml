@@ -1,10 +1,10 @@
 name = "WordNet"
 uuid = "a945a9ba-879e-550e-aa45-2a4d52798e91"
 authors = ["Contributors..."]
-version = "0.2.3"
+version = "0.2.4"
 
 [compat]
-DataDeps = "0.7"
+DataDeps = "0.7, 1"
 julia = "1"
 
 [deps]
